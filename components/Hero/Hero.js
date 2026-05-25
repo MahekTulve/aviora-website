@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import Reveal from "@/components/Reveal/Reveal";
 import styles from "./Hero.module.css";
-
+// import heroImage from "/public/images/hero-bg.jpg"
 export default function Hero() {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -14,8 +14,6 @@ export default function Hero() {
   });
 
   const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "25%"]);
-  const sculptureY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
-  const ringRotate = useTransform(scrollYProgress, [0, 1], [0, 45]);
   const contentOpacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
   const contentY = useTransform(scrollYProgress, [0, 0.5], [0, -80]);
 
@@ -23,7 +21,7 @@ export default function Hero() {
     <section id="home" className={styles.hero} ref={ref}>
       <motion.div className={styles.bg} style={{ y: bgY }}>
         <Image
-          src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1920&q=80"
+         src="/images/hero_image.png"
           alt="Atmospheric mountain landscape"
           fill
           priority
@@ -80,18 +78,6 @@ export default function Hero() {
               </motion.a>
             </div>
           </Reveal>
-        </motion.div>
-
-        <motion.div className={styles.visual} style={{ y: sculptureY }}>
-          <motion.div
-            className={styles.ring}
-            style={{ rotate: ringRotate }}
-          />
-          <div className={styles.sculpture}>
-            <span className={styles.sculptureLetter}>A</span>
-            <div className={styles.rock} />
-          </div>
-          <div className={styles.glowOrb} />
         </motion.div>
       </div>
 

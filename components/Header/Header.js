@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import styles from "./Header.module.css";
@@ -39,8 +39,14 @@ export default function Header() {
     >
       <div className={`container ${styles.inner}`}>
         <a href="#home" className={styles.logo}>
-          <span className={styles.logoMark}>A</span>
-          <span className={styles.logoText}>AVIORA</span>
+          <Image
+         src="/images/logo.png"
+          alt="Atmospheric mountain landscape"
+          fill
+          priority
+          className={styles.logoIcon}
+          
+        />
         </a>
 
         <nav className={styles.nav} aria-label="Main">
