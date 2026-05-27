@@ -39,14 +39,13 @@ export default function Header() {
     >
       <div className={`container ${styles.inner}`}>
         <a href="#home" className={styles.logo}>
-          <Image
-         src="/images/logo.png"
-          alt="Atmospheric mountain landscape"
-          fill
-          priority
-          className={styles.logoIcon}
-          
-        />
+          <img
+            src="/images/logo.png"
+            alt="Atmospheric mountain landscape"
+           
+            className={styles.logoIcon}
+
+          />
         </a>
 
         <nav className={styles.nav} aria-label="Main">
